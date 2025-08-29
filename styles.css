@@ -1,0 +1,322 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff8f0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ff6f61;
+    padding: 15px 30px;
+    color: white;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffd700; /* Gold color on hover */
+}
+
+.hero {
+    background-image: url('hero-bg.jpg');
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 48px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.cta-button {
+    background-color: #ffd700;
+    color: #ff6f61;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #ff6f61;
+    color: white;
+}
+
+.services {
+    padding: 50px 20px;
+    background-color: #ffe4e1; /* Light pink background */
+}
+
+.service-grid {
+    display: flex;
+    justify-content: space-around;
+}
+
+.service {
+    text-align: center;
+    width: 30%;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.service:hover {
+    transform: scale(1.05);
+}
+
+.service img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.about, .testimonials, .promotions {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.testimonials blockquote {
+    font-style: italic;
+    margin: 20px auto;
+    padding: 15px;
+    border-left: 5px solid #ff6f61;
+    background-color: #fff5f5; /* Light red background */
+}
+
+footer {
+    background-color: #ff6f61;
+    padding: 20px 0;
+    text-align: center;
+    color: white;
+}
+
+footer .social-media a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+footer .social-media a:hover {
+    color: #ffd700; /* Gold color on hover */
+}
+
+.contact-info {
+    margin-top: 10px;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+   
+}
+
+header {
+    background-color: #ff6f61;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2.10em;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffd700; /* Golden color on hover */
+}
+
+.hero {
+    background-image: url('https://naomisheadmasters.com/wp-content/uploads/2023/12/1679020438_en-idei-club-p-luxury-hair-salon-intere-instagram-11.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+.hero:after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Dark overlay */
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    z-index: 1;
+}
+
+.cta-button {
+    background-color: #ffd700; /* Golden button */
+    color: #ff6f61;
+    margin-top: 15px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+    z-index: 1;
+}
+
+.cta-button:hover {
+    background-color: #ff6f61; /* Reverse colors on hover */
+    color: white;
+}
+
+.services {
+    padding: 40px 20px;
+    background-color: #ffffff;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.service-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.service {
+    width: 300px;
+    padding: 20px;
+    margin: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    background-color: #f9f9f9;
+}
+
+.service:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.service img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.service h3 {
+    font-size: 1.5em;
+    margin: 10px 0;
+    color: #ff6f61;
+}
+
+.service p {
+    padding: 0 10px 10px;
+    font-size: 0.9em;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.about, .testimonials, .promotions {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.promo {
+    margin-bottom: 20px;
+}
+
+.about h2, .testimonials h2, .promotions h2 {
+    color: #ff6f61;
+    margin-bottom: 20px;
+}
+
+footer {
+    background-color: #ff6f61;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    
+}
+
+.social-media a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.social-media a:hover {
+    color: #ffd700; /* Golden color on hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .service-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+}
